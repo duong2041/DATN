@@ -106,8 +106,12 @@
   padding: 10px;
 }
 
+.dc-header .services-nav {
+  position: relative;
+}
+
 .dc-header .mega-panel {
-  left: clamp(0px, 55%, calc(100% - 526px));
+  left: 0;
 }
 
 /* KICKER + DOT */
@@ -304,6 +308,7 @@
   flex-wrap: wrap;
   margin-top: 26px;
 }
+
 .dc-hero-actions .dc-text-link {
   padding: 12px 22px;
   min-height: 48px;
@@ -314,6 +319,7 @@
   box-shadow: 0 2px 10px rgba(36, 63, 57, 0.05);
   transition: background .2s, border-color .2s, transform .2s, color .2s;
 }
+
 .dc-hero-actions .dc-text-link:hover {
   background: #ffffff;
   border-color: var(--dc-blue);
