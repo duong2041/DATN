@@ -1,0 +1,12 @@
+import { useState } from 'react'
+import provinces from './data/vietnam-addresses.json'
+import { joinAddress,splitAddress } from './address-utils'
+export default function AddressField({defaultValue=''}) {
+ const [form,setForm]=useState(()=>splitAddress(defaultValue,provinces))
+ const province=provinces.find(p=>p.code===form.provinceCode)
+ const ward=province?.wards.find(w=>w.code===form.wardCode)
+ const address=form.structured?joinAddress(form.detail,ward,province):form.detail
+ const tooLong=address.length>255
+ function selectProvince(code){setForm(f=>({...f,provinceCode:code,wardCode:'',detail:f.structured?f.detail:'',structured:true}))}
+ return <fieldset className="address-fieldset"><legend>Địa chỉ</legend><div className="address-options"><label className="field" htmlFor="address-province"><span>Tỉnh/Thành phố</span><select id="address-province" autoComplete="address-level1" value={form.provinceCode} required={form.structured} onChange={e=>selectProvince(e.target.value)}><option value="">Chọn tỉnh/thành phố</option>{provinces.map(p=><option key={p.code} value={p.code}>{p.name}</option>)}</select></label><label className="field" htmlFor="address-ward"><span>Phường/Xã</span><select id="address-ward" autoComplete="address-level2" value={form.wardCode} disabled={!province} required={form.structured} onChange={e=>setForm(f=>({...f,wardCode:e.target.value}))}><option value="">{province?'Chọn phường/xã':'Chọn tỉnh/thành phố trước'}</option>{province?.wards.map(w=><option key={w.code} value={w.code}>{w.name}</option>)}</select></label></div><label className="field" htmlFor="address-detail"><span>{form.structured?'Số nhà, tên đường, thôn/xóm':'Địa chỉ hiện tại'}</span><input id="address-detail" autoComplete="street-address" value={form.detail} maxLength={255} placeholder="Ví dụ: 12 Nguyễn Trãi" aria-describedby="address-help" onChange={e=>setForm(f=>({...f,detail:e.target.value}))} ref={input=>input?.setCustomValidity(tooLong?'Địa chỉ tối đa 255 ký tự.':'')}/></label><input type="hidden" name="address" value={address}/><small id="address-help" className="muted">{form.structured?address?'Địa chỉ sẽ lưu: '+address:'Chọn tỉnh/thành phố và phường/xã.':'Bạn có thể giữ địa chỉ hiện tại hoặc chọn địa chỉ mới từ danh sách.'}</small>{tooLong&&<small role="alert">Địa chỉ quá dài, vui lòng rút gọn số nhà/tên đường.</small>}</fieldset>
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "areas": [
+    {
+      "id": "overview",
+      "category": "overview",
+      "name": "Tổng quan phòng khám",
+      "description": "",
+      "sort_order": 0,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "reception",
+      "category": "reception",
+      "name": "Lễ tân và khu vực tiếp đón",
+      "description": "",
+      "sort_order": 10,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "treatment",
+      "category": "treatment",
+      "name": "Phòng khám và điều trị",
+      "description": "",
+      "sort_order": 20,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "equipment",
+      "category": "equipment",
+      "name": "Trang thiết bị nha khoa",
+      "description": "",
+      "sort_order": 30,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "sterilization",
+      "category": "sterilization",
+      "name": "Khu vực vô trùng",
+      "description": "",
+      "sort_order": 40,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "6f76681b-b600-401e-90e9-40ddd5abc250",
+      "deleted_at": null,
+      "category": "reception",
+      "name": "Khu tiếp đón kiểm thử",
+      "description": "Không gian kiểm thử",
+      "sort_order": 5,
+      "is_published": true,
+      "cover_image_id": "82d0815f-3910-47e6-acfe-5598a65bf5be",
+      "images": [
+        {
+          "id": "5fe79961-887b-46ae-bbc1-69c93477c0c6",
+          "caption": "Ảnh 2",
+          "storage_key": "1c7e393d-59a4-4650-9f69-38f7d67817e0.webp"
+        },
+        {
+          "id": "b8126241-3217-4c04-9fb0-441eb9476bfc",
+          "caption": "Ảnh 0",
+          "storage_key": "a9e86931-f223-474c-b82e-207bb738c4d5.webp"
+        },
+        {
+          "id": "82d0815f-3910-47e6-acfe-5598a65bf5be",
+          "caption": "Ảnh 1",
+          "storage_key": "7a639cc1-9197-4c47-994b-588331acf955.webp"
+        }
+      ],
+      "updated_at": "2026-10-01T18:08:52.945Z",
+      "updated_by": 1
+    }
+  ]
+}

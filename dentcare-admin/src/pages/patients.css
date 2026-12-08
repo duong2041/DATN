@@ -1,0 +1,19 @@
+.patient-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e2f3ef;
+  color: #15665d;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.patient-avatar-large {
+  width: 72px;
+  height: 72px;
+  font-size: 24px;
+}

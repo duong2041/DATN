@@ -1,0 +1,127 @@
+.cashier-receipt { padding: clamp(14px, 3vw, 26px); border-radius: 16px; }
+.cashier-receipt .receipt-heading {
+ align-items: center;
+ margin: 0 0 18px;
+ padding-bottom: 16px;
+ border-bottom: 1px solid var(--border);
+}
+.cashier-receipt-brand, .cashier-receipt-id { display: flex; gap: 10px; }
+.cashier-receipt-brand { align-items: center; min-width: 0; }
+.cashier-receipt-icon {
+ display: grid;
+ place-items: center;
+ flex: 0 0 44px;
+ height: 44px;
+ border-radius: 12px;
+ background: #e8f0ff;
+ color: #245bb1;
+}
+.cashier-receipt .receipt-heading p { margin: 0 0 3px; color: var(--text-secondary); }
+.cashier-receipt .receipt-heading h3 { margin: 0; font-size: clamp(16px, 2vw, 21px); }
+.cashier-receipt-id { align-items: flex-end; flex-direction: column; overflow-wrap: anywhere; }
+.cashier-receipt-id .unpaid, .cashier-receipt-id .partial { color: #77510d; background: #fff3d7; }
+.cashier-receipt-id .paid { color: #196741; background: #e4f6ed; }
+.cashier-receipt-simulated { margin: 0 0 14px; color: var(--text-secondary); }
+.cashier-receipt-info, .cashier-receipt-bottom {
+ display: grid;
+ grid-template-columns: repeat(2, minmax(0, 1fr));
+ gap: 14px;
+}
+.cashier-receipt-info section, .cashier-receipt-totals {
+ border: 1px solid var(--border);
+ border-radius: 12px;
+ background: var(--bg-base);
+ padding: 14px;
+}
+.cashier-receipt-info h4 { margin: 0 0 10px; font-size: 14px; }
+.cashier-receipt-info dl, .cashier-receipt-totals { margin: 0; }
+.cashier-receipt-info dl > div, .cashier-receipt-totals > div {
+ display: grid;
+ grid-template-columns: minmax(100px, 40%) minmax(0, 1fr);
+ gap: 8px;
+ align-items: baseline;
+ padding: 4px 0;
+ font-size: 13px;
+}
+.cashier-receipt dt, .cashier-receipt-bottom p { color: var(--text-secondary); }
+.cashier-receipt dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.cashier-receipt-items { margin: 18px 0; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.cashier-receipt-items th:first-child, .cashier-receipt-items td:first-child { width: 40%; }
+.cashier-receipt-items th:not(:first-child), .cashier-receipt-items td:not(:first-child) { text-align: right; }
+.cashier-receipt-items tr:last-child td { border-bottom: 0; }
+.cashier-receipt-bottom p { margin: 0 0 5px; font-size: 13px; }
+.cashier-receipt-notes { margin-top: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cashier-receipt-totals dd { text-align: right; font-variant-numeric: tabular-nums; }
+.cashier-receipt-totals > .cashier-receipt-due {
+ margin-top: 7px;
+ padding-top: 10px;
+ border-top: 1px solid var(--border);
+ font-size: 16px;
+ font-weight: 700;
+}
+.cashier-receipt-due dd { color: #245bb1; font-size: clamp(18px, 3vw, 24px); }
+@media (max-width: 650px) {
+ .cashier-receipt .receipt-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+ .cashier-receipt-id { align-items: center; flex-direction: row; flex-wrap: wrap; }
+ .cashier-receipt-info, .cashier-receipt-bottom { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+ .cashier-receipt-info section, .cashier-receipt-totals, .cashier-receipt-items { break-inside: avoid; }
+}
+
+
+.cashier-payment-tools { display: grid; gap: 12px; margin-top: 16px; }
+.cashier-payment-print, .cashier-payment-submit {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: flex-end;
+ gap: 8px;
+}
+.cashier-payment-panel {
+ padding: 14px 16px;
+ border: 1px solid #dce7ef;
+ border-radius: 12px;
+ background: #f6f9fc;
+}
+.cashier-payment-panel h3 {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ margin: 0 0 12px;
+ color: #244258;
+ font-size: 15px;
+}
+.cashier-payment-panel h3 svg { color: #087f79; }
+.cashier-payment-fields, .cashier-discount-fields {
+ display: flex;
+ align-items: flex-end;
+ flex-wrap: wrap;
+ gap: 10px;
+}
+.cashier-payment-fields label, .cashier-discount-fields label {
+ display: grid;
+ gap: 5px;
+ flex: 1 1 160px;
+ min-width: 0;
+ max-width: 280px;
+ font-size: 13px;
+ color: #3d556b;
+}
+.cashier-payment-change {
+ display: grid;
+ align-self: stretch;
+ align-content: center;
+ gap: 2px;
+ padding: 7px 12px;
+ border-radius: 8px;
+ background: #e3f3ee;
+ color: #145b50;
+ font-size: 12px;
+}
+.cashier-payment-change strong { font-size: 15px; font-variant-numeric: tabular-nums; }
+.cashier-payment-submit { margin-top: 12px; }
+.cashier-payment-submit > :not(button) { width: 100%; }
+@media (max-width: 540px) {
+ .cashier-payment-fields label, .cashier-discount-fields label { max-width: none; }
+ .cashier-payment-change, .cashier-payment-submit > button { width: 100%; }
+}

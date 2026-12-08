@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "areas": [
+    {
+      "id": "overview",
+      "category": "overview",
+      "name": "Tổng quan phòng khám",
+      "description": "",
+      "sort_order": 0,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "reception",
+      "category": "reception",
+      "name": "Lễ tân và khu vực tiếp đón",
+      "description": "",
+      "sort_order": 10,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "treatment",
+      "category": "treatment",
+      "name": "Phòng khám và điều trị",
+      "description": "",
+      "sort_order": 20,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "equipment",
+      "category": "equipment",
+      "name": "Trang thiết bị nha khoa",
+      "description": "",
+      "sort_order": 30,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "sterilization",
+      "category": "sterilization",
+      "name": "Khu vực vô trùng",
+      "description": "",
+      "sort_order": 40,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    }
+  ]
+}

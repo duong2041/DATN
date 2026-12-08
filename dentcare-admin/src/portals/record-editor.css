@@ -1,0 +1,51 @@
+.record-editor-footer {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border: 1px solid #dce7ef;
+  border-radius: 12px;
+  background: #f5f8fb;
+}
+
+.record-editor-hint {
+  margin: 0 0 10px;
+  color: #475d70;
+  font-size: 13px;
+}
+
+.record-editor-confirm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #1b3749;
+}
+
+.record-editor-confirm-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #dff3ec;
+  color: #086b5e;
+}
+
+.record-editor-confirm p {
+  margin: 2px 0 0;
+  color: #475d70;
+  font-size: 13px;
+}
+
+.record-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.record-editor-actions .btn { gap: 6px; }
+
+@media (max-width: 540px) {
+  .record-editor-actions .btn { flex: 1 1 auto; justify-content: center; }
+}

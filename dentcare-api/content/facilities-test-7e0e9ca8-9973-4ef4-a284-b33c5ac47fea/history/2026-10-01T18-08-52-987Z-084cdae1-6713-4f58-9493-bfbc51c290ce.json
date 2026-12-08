@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "areas": [
+    {
+      "id": "overview",
+      "category": "overview",
+      "name": "Tổng quan phòng khám — đã cập nhật",
+      "description": "Mô tả Tổng quan phòng khám",
+      "sort_order": 100,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": "2026-10-01T18:08:52.961Z",
+      "updated_by": 1
+    },
+    {
+      "id": "reception",
+      "category": "reception",
+      "name": "Lễ tân và khu vực tiếp đón — đã cập nhật",
+      "description": "Mô tả Lễ tân và khu vực tiếp đón",
+      "sort_order": 99,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": "2026-10-01T18:08:52.969Z",
+      "updated_by": 1
+    },
+    {
+      "id": "treatment",
+      "category": "treatment",
+      "name": "Phòng khám và điều trị — đã cập nhật",
+      "description": "Mô tả Phòng khám và điều trị",
+      "sort_order": 98,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": "2026-10-01T18:08:52.975Z",
+      "updated_by": 1
+    },
+    {
+      "id": "equipment",
+      "category": "equipment",
+      "name": "Trang thiết bị nha khoa — đã cập nhật",
+      "description": "Mô tả Trang thiết bị nha khoa",
+      "sort_order": 97,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": "2026-10-01T18:08:52.981Z",
+      "updated_by": 1
+    },
+    {
+      "id": "sterilization",
+      "category": "sterilization",
+      "name": "Khu vực vô trùng",
+      "description": "",
+      "sort_order": 40,
+      "is_published": true,
+      "cover_image_id": null,
+      "images": [],
+      "deleted_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "6f76681b-b600-401e-90e9-40ddd5abc250",
+      "deleted_at": null,
+      "category": "reception",
+      "name": "Khu tiếp đón kiểm thử",
+      "description": "Không gian kiểm thử",
+      "sort_order": 5,
+      "is_published": true,
+      "cover_image_id": "82d0815f-3910-47e6-acfe-5598a65bf5be",
+      "images": [
+        {
+          "id": "5fe79961-887b-46ae-bbc1-69c93477c0c6",
+          "caption": "Ảnh 2",
+          "storage_key": "1c7e393d-59a4-4650-9f69-38f7d67817e0.webp"
+        },
+        {
+          "id": "b8126241-3217-4c04-9fb0-441eb9476bfc",
+          "caption": "Ảnh 0",
+          "storage_key": "a9e86931-f223-474c-b82e-207bb738c4d5.webp"
+        },
+        {
+          "id": "82d0815f-3910-47e6-acfe-5598a65bf5be",
+          "caption": "Ảnh 1",
+          "storage_key": "7a639cc1-9197-4c47-994b-588331acf955.webp"
+        }
+      ],
+      "updated_at": "2026-10-01T18:08:52.945Z",
+      "updated_by": 1
+    }
+  ]
+}

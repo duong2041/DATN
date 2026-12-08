@@ -1,0 +1,12 @@
+'use strict';
+const router=require('express').Router();
+const {authenticate,authorize}=require('../middlewares/auth.middleware');
+const controller=require('../controllers/doctorProfile.controller');
+const {upload}=require('../middlewares/doctor-upload.middleware');
+const rateLimit=require('../middlewares/rate-limit.middleware');
+router.get('/doctor-profiles',controller.publicList);
+router.get('/doctor-media/:key',(req,res,next)=>req.headers.authorization?authenticate(req,res,next):next(),controller.media);
+router.param('id',(req,res,next,id)=>/^[1-9]\d*$/.test(id)&&Number.isSafeInteger(Number(id))?next():res.status(400).json({success:false,message:'Mã bác sĩ không hợp lệ'}));
+router.get('/users/:id/doctor-profile',authenticate,authorize('admin'),controller.get);
+router.put('/users/:id/doctor-profile',authenticate,authorize('admin'),rateLimit({limit:30,windowMs:60000}),upload,controller.save);
+module.exports=router;

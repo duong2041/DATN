@@ -1,0 +1,16 @@
+node_modules/
+.env
+uploads/
+*.log
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# Local database credentials and configuration backups
+.env.*
+!.env.*.example
+
+.backups/
+
+!.env.example

@@ -1,0 +1,8 @@
+{
+    "name":  "dentcare",
+    "private":  true,
+    "scripts":  {
+                    "dev":  "npm start",
+                    "start":  "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-system.ps1 -SkipWorker"
+                }
+}

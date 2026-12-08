@@ -1,0 +1,35 @@
+/* DentCare soft botanical palette. Legacy blue variables remain compatibility aliases. */
+:root{--primary:#2c766b;--primary-hover:#215e56;--accent:#317367;--blue:var(--primary);--blue-d:var(--primary-hover);--blue-l:#edf3ec;--teal:var(--accent);--teal-d:var(--primary-hover);--teal-l:#edf3ec;--ink:#243f39;--dark:#243f39;--muted:#62726b;--canvas:#f7f8f5;--surface:#fff;--border:#dde5db;--mint:#eaf0e7}
+.dc-home,.dc-header,.dc-footer{--dc-blue:#2c766b;--dc-blue-d:#215e56;--dc-blue-l:#edf3ec;--dc-teal:#317367;--dc-teal-d:#215e56;--dc-teal-l:#edf3ec;--dc-ink:#243f39;--dc-muted:#62726b;--dc-line:#dde5db}
+body{background:#f7f8f5;color:#243f39}
+.dc-store-header{background:#eef3ed;border-bottom-color:#dce5d9;box-shadow:0 2px 12px #273e3005}
+.dc-store-header .dc-header-actions>.dc-header-location{background:#e0eadd;color:#3f6254}
+.dc-store-header .dc-header-search{background:#fff;border-color:#fff;box-shadow:none}
+.dc-store-header .dc-brand-mark{background:#2c766b}.dc-store-header .dc-brand-name>span{color:#317367}
+.dc-store-header .dc-header-search input::placeholder{color:#6d7c72}
+.dc-store-header .main-nav>a,.dc-store-header .services-trigger{color:#38564b}.dc-store-header .main-nav>a.active{color:#215e56}
+.dc-hero{background:#edf3ec;border-color:#e0e8dc}.dc-hero h1>span{color:#317367}
+.dc-photo-label{background:#fffffff0;color:#3d5d4f}
+.card,.account-sidebar{border-color:#e0e6dd;box-shadow:0 5px 24px #344f3207}
+.account-avatar{background:#e8eee3;color:#38644c}
+.account-sidebar .account-nav a.active{background:#e8f0e5;color:#275d43}.account-sidebar .account-nav a:hover{background:#f1f5ed;color:#275d43}
+.round-icon,.section-icon{background:#ebf1e8;color:#2c766b}
+.field input,.field select,.field textarea{border-color:#dce5d8}.field input:focus,.field select:focus,.field textarea:focus{border-color:#82aa94;box-shadow:0 0 0 3px #2c766b0e}
+.field input[readonly]{background:#f4f6f1;color:#62726b}
+.auth-intro{background:linear-gradient(145deg,#284b40,#3b6956)}.auth-intro .eyebrow{color:#d1dfc7}.auth-intro h1{color:#fff}.auth-intro h1 em{color:#e1ead0}
+.auth-intro>p,.auth-benefit{color:#e2e9dc}.auth-benefit svg,.auth-emblem{color:#d1dec6}.auth-card{box-shadow:none}
+.address-fieldset,.invoice-totals{background:#f8faf5;border-color:#e0e7d9}
+.booking-aside,.profile-layout .booking-aside{background:#edf3e9;border-color:#dce6d5}
+.booking-steps .current{background:#edf3e9;border-color:#bfd2b9;color:#345f44}.booking-steps .current>span{background:#2c766b;color:#fff}
+.booking-steps .complete{color:#3c6b4a}.booking-steps .complete>span{background:#dfead8}
+.notification-toolbar{background:#edf3e9;border-color:#dce6d5}.notification.unread{background:#fcfefb;border-left-color:#6c956f}.notification-unread-label{background:#e9f1e3;color:#426642}
+.service-card .card-bottom>strong,.price{color:#2c766b}.tag{background:#f3eee5;color:#756345}
+.hero-note,.fc-hero-mark{background:#edf3e9;color:#486a56}
+.cta{background:#edf2e8;border-color:#dde6d5}.cta h2{color:#2e4f40}.cta p{color:#62726b}
+.dc-footer{background:#213c34;color:#eaf0e5;border-top-color:#213c34}.dc-footer p,.dc-footer-columns a,.dc-footer-bottom{color:#cfddce}
+.dc-footer .dc-brand-name,.dc-footer h3{color:#f4f6ed}.dc-footer .dc-brand-name>span,.dc-footer-intro h2>span{color:#c4d6b7}.dc-footer .dc-brand-mark{background:#3b6251}
+.dc-footer .dc-kicker{color:#c4d6b7}.dc-footer .dc-button-light{background:#f8f9f3;color:#2e4f40;border-color:#f8f9f3}.dc-footer-intro,.dc-footer-bottom{border-color:#ffffff18}
+button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#7da98c}::selection{background:#dbe7ce;color:#243f39}
+/* Use the same font as the service category buttons. Font sizes and weights stay unchanged. */
+:root{--font-customer:'Be Vietnam Pro',system-ui,sans-serif}
+html,body,#root,#root *{font-family:var(--font-customer)}

@@ -1,0 +1,113 @@
+.system-console {
+  --console-ink: #16243b;
+  --console-muted: #52637a;
+  --console-border: #dce4ef;
+  --console-accent: #294eba;
+  display: grid;
+  gap: 20px;
+  max-width: 1280px;
+  margin-inline: auto;
+  color: var(--console-ink);
+}
+.system-console__hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(22px, 3vw, 38px);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 95% -15%, #3156a6 0%, transparent 62%), linear-gradient(110deg, #141f37, #21375e);
+  color: white;
+}
+.system-console__hero h1 { margin: 0 0 8px; font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.16; color: #ffffff; }
+.system-console__hero p { margin: 0; color: #dee8fb; font-size: 1rem; }
+.system-console__emblem {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex: 0 0 auto;
+  border: 1px solid #829cce;
+  border-radius: 22px;
+  color: #dbe8ff;
+  background: #ffffff10;
+}
+.system-console__tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  padding: 5px;
+  background: #fff;
+  border: 1px solid var(--console-border);
+  border-radius: 14px;
+}
+.system-console__tabs button, .system-console__primary, .system-console__secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.system-console__tabs button { border: 0; background: transparent; color: var(--console-muted); font-size: .875rem; }
+.system-console__tabs button:hover { background: #f3f6fb; }
+.system-console__tabs button[aria-pressed="true"] { background: #eaf0ff; color: #21439f; }
+.system-console :is(button, a, input):focus-visible { outline: 2px solid var(--console-accent); outline-offset: 3px; }
+.system-console__tabs svg, .system-console__footer svg { flex-shrink: 0; }
+.system-console__surface, .system-console__metric {
+  background: #fff;
+  border: 1px solid var(--console-border);
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #1b315808;
+}
+.system-console__surface { margin: 0; padding: clamp(18px, 2.4vw, 30px); }
+.system-console h2 { margin: 0; color: var(--console-ink); font-size: 1.25rem; }
+.system-console__heading { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.system-console__heading p { margin: 4px 0 0; color: var(--console-muted); }
+.system-console__icon { display: grid; place-items: center; width: 44px; height: 44px; flex: 0 0 auto; border-radius: 12px; background: #ecf2ff; color: var(--console-accent); }
+.system-console__fields, .system-console__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.system-console__fields label, .system-console__details > div { display: grid; gap: 8px; background: #f7f9fd; border: 1px solid #e5ebf5; border-radius: 12px; padding: 16px; }
+.system-console__fields label { font-weight: 650; }
+.system-console__fields small, .system-console__row small, .system-console__row time { font-size: .8125rem; font-weight: 400; color: var(--console-muted); }
+.system-console__input { display: flex; align-items: center; border: 1px solid #c4d1e4; border-radius: 9px; background: white; }
+.system-console__input input { width: 100%; min-width: 0; padding: 10px 12px; border: 0; background: transparent; color: var(--console-ink); font: inherit; }
+.system-console__input > span { padding-inline: 12px; color: var(--console-muted); font-size: .875rem; font-weight: 500; }
+.system-console__footer { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--console-border); }
+.system-console__footer > span { display: inline-flex; align-items: center; gap: 8px; color: var(--console-muted); font-size: .875rem; }
+.system-console__primary { border: 1px solid var(--console-accent); background: var(--console-accent); color: white; }
+.system-console__primary:hover { background: #203f9c; }
+.system-console__primary:disabled { opacity: .65; cursor: wait; }
+.system-console__secondary { border: 1px solid var(--console-border); color: var(--console-accent); background: #fff; }
+.system-console__metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr)); gap: 14px; }
+.system-console__metric { display: grid; gap: 8px; padding: 16px; color: var(--console-muted); font-size: .875rem; }
+.system-console__metric strong { color: var(--console-ink); font-size: 1.35rem; overflow-wrap: anywhere; }
+.system-console__details { margin: 0; }
+.system-console__details dt { color: var(--console-muted); }
+.system-console__details dd { margin: 0; font-weight: 650; }
+.system-console__links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
+.system-console__links a { color: var(--console-accent); font-weight: 650; }
+.system-console__row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--console-border); overflow-wrap: anywhere; }
+.system-console__row:last-child { border-bottom: 0; }
+.system-console__row > div { flex: 1 1 180px; }
+.system-console__row small { display: block; margin-top: 4px; }
+.system-console__status { padding: 4px 10px; border-radius: 20px; background: #eaf0ff; color: #21439f; font-size: .875rem; }
+.system-console__status[data-failed="true"] { background: #fdebed; color: #982a3d; }
+.system-console__log + .system-console__log { margin-top: 24px; }
+.system-console__empty { margin: 14px 0 0; color: var(--console-muted); }
+.system-console__alert, .system-console__message { margin: 0; padding: 12px 16px; border-radius: 10px; }
+.system-console__alert { color: #982a3d; background: #fdebed; }
+.system-console__message { color: #125344; background: #e2f5ee; }
+@media (max-width: 780px) {
+  .system-console__tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .system-console { gap: 14px; }
+  .system-console__emblem { display: none; }
+  .system-console__fields, .system-console__details { grid-template-columns: 1fr; }
+  .system-console__tabs button { justify-content: flex-start; }
+  .system-console__primary { width: 100%; }
+}
